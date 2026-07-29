@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>KANBAN-BOARD</title>
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="left">KANBAN</div>
+            <div class="riht">
+                <button id="toggle-modal">Add new Task</button>
+            </div>
+        </nav>
+        <section class="board">
+            <div  id="todo"   class="task-col">
+                 <div class="heading">
+                <div class="left">To Do</div>
+                <div class="right">count</div>
+            </div>
+        <!-- <div  draggable="true" class="task">
+            <h2>Task1</h2>
+            <p>Description for task 1</p>
+            <button>Delete</button>
+        </div> -->
+    </div>
+            <div id="progress" class="task-col">
+                <div class="heading">
+                <div class="left">In progress</div>
+                <div class="right">count</div>
+            </div>
+
+            
+        </div>
+        </div>
+            <div id="complete" class="task-col ">
+                <div class="heading">
+                <div class="left">complete</div>
+                <div class="right">count</div>
+            </div>
+         
+        </div></div>
+        </section>
+    </main>
+
+    <div class="modal  add-new-task">
+        <div class="bg"></div>
+     <div class="centre">
+         <input  id="task-title-input"  type="text" placeholder=" task-title">
+         <textarea id="task-desc-input" placeholder="task-description "></textarea>
+         <button id="add-new-task" class="add-task-btn">Add task</button>
+
+        
+     </div>
+  </div>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
