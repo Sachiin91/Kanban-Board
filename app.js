@@ -19,7 +19,7 @@ function addTask(title,desc,column){
          <button>Delete</button>
          `   ;      
         column.appendChild(div);
-       div.addEventListener("drag",(e)=>{   //drag se dragstart
+       div.addEventListener("drag",(e)=>{   
         dragElement=div;
 
 
@@ -50,8 +50,7 @@ function updateTaskCount(){
          })
 
          localStorage.setItem("tasks",JSON.stringify(tasksData));
-         //local storage me save karne k liye
-
+       
          count.innerText = tasks.length;
        })
 
