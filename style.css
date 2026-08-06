@@ -181,3 +181,70 @@ section .task-col  .task button{
 
 
 }
+
+
+
+/* Responsive  for Mobile and tablets */
+
+@media screen and (max-width: 768px) {
+
+    .task-col{
+        width: 100%;
+        max-width: 100%;
+        min-height: 120px;
+        max-height: none ;
+
+    }
+    .board {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 16px;
+    height: auto;
+  }
+    nav {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    gap: 10px;
+  }
+ 
+  nav .left {
+    font-size: 20px;
+  }
+ 
+  #toggle-modal {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+  .heading {
+    padding: 10px 14px;
+  }
+ 
+  .heading .left {
+    font-size: 16px;
+  }
+ 
+  .centre {
+    width: 88%;
+    max-width: 400px;
+    padding: 20px;
+  }
+ 
+  #task-title-input,
+  #task-desc-input {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px; 
+  }
+ 
+  #task-desc-input {
+    min-height: 90px;
+  }
+ 
+  .add-task-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+  }
+
+}
